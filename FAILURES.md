@@ -1,6 +1,6 @@
 # A correct citation can still answer the wrong question
 
-**Decision.** For this two-setting schema, use guarded extraction for the demo. Keep the neural runs visible as experiments. None of the variants should control live equipment.
+**Decision.** For this two-setting schema, use identity-aware extraction for the demo. Keep the neural runs visible as experiments. None of the variants should control live equipment.
 
 ### 1 · The top three concealed a ranking error
 
@@ -18,4 +18,8 @@ The boosted template answered all eight unknowns. The guard rejected five but re
 
 The guard still accepts a Studio camera question because the site and “dimming delay” match [R21](corpus/R21.md). The returned light-controller fact passes source support. This explains how perfect template faithfulness coexists with three false answers on eight unknowns.
 
-**Next test.** Require consistent device identity when a question names a device. Score matched wrong-device pairs alongside short legitimate queries that omit the device. A blanket requirement could reject useful questions like “How often does Library sample CO2?”
+### 4 · What changed after review
+
+The identity check rejected all eight known unknowns while preserving 33 correct answers. On [six new pairs](results/pairs.md) it retained all six valid answers and refused four wrong devices, up from one. Projector and scanner fell outside its vocabulary. Adding just those words would hide the generalization problem.
+
+[MiniLM and hybrid fusion](results/comparison.md) matched the boosted retriever. Removing aliases from hybrid left top-one retrieval at 36/36 but dropped exact answers from 33 to 26. The next bottleneck is mapping a paraphrase to a setting within the right document.
