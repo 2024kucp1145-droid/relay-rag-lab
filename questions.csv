@@ -1,0 +1,73 @@
+split,kind,question,doc,field,value
+dev,direct,What is the CO2 sampling interval for the Atrium air monitor?,R01,CO2 sampling interval,30 seconds
+test,direct,Atrium / air monitor - what is its ventilation alert threshold?,R01,ventilation alert threshold,950 ppm
+dev,direct,What is the CO2 sampling interval for the Library air monitor?,R02,CO2 sampling interval,90 seconds
+test,direct,Library / air monitor - what is its ventilation alert threshold?,R02,ventilation alert threshold,800 ppm
+dev,direct,What is the heartbeat interval for the Atrium occupancy counter?,R03,heartbeat interval,45 seconds
+test,direct,Atrium / occupancy counter - what is its vacancy delay?,R03,vacancy delay,8 minutes
+dev,direct,What is the heartbeat interval for the Studio occupancy counter?,R04,heartbeat interval,20 seconds
+test,direct,Studio / occupancy counter - what is its vacancy delay?,R04,vacancy delay,3 minutes
+dev,direct,What is the offline buffer capacity for the Dock gateway?,R05,offline buffer capacity,12000 events
+test,direct,Dock / gateway - what is its reconnect delay?,R05,reconnect delay,15 seconds
+dev,direct,What is the offline buffer capacity for the Annex gateway?,R06,offline buffer capacity,6000 events
+test,direct,Annex / gateway - what is its reconnect delay?,R06,reconnect delay,40 seconds
+dev,direct,What is the offline buffer capacity for the Library gateway?,R07,offline buffer capacity,9000 events
+test,direct,Library / gateway - what is its reconnect delay?,R07,reconnect delay,25 seconds
+dev,direct,What is the open alert delay for the Dock door sensor?,R08,open alert delay,2 minutes
+test,direct,Dock / door sensor - what is its battery warning threshold?,R08,battery warning threshold,18 percent
+dev,direct,What is the open alert delay for the Vault door sensor?,R09,open alert delay,10 seconds
+test,direct,Vault / door sensor - what is its battery warning threshold?,R09,battery warning threshold,25 percent
+dev,direct,What is the humidity ceiling for the Vault humidity probe?,R10,humidity ceiling,55 percent
+test,direct,Vault / humidity probe - what is its calibration interval?,R10,calibration interval,60 days
+dev,direct,What is the humidity ceiling for the Archive humidity probe?,R11,humidity ceiling,48 percent
+test,direct,Archive / humidity probe - what is its calibration interval?,R11,calibration interval,30 days
+dev,direct,What is the self test interval for the Archive leak detector?,R12,self test interval,7 days
+test,direct,Archive / leak detector - what is its alarm repeat interval?,R12,alarm repeat interval,5 minutes
+dev,direct,What is the self test interval for the Basement leak detector?,R13,self test interval,14 days
+test,direct,Basement / leak detector - what is its alarm repeat interval?,R13,alarm repeat interval,2 minutes
+dev,direct,What is the cycle timeout for the Basement pump controller?,R14,cycle timeout,75 seconds
+test,direct,Basement / pump controller - what is its restart delay?,R14,restart delay,6 minutes
+dev,direct,What is the cycle timeout for the Roof pump controller?,R15,cycle timeout,50 seconds
+test,direct,Roof / pump controller - what is its restart delay?,R15,restart delay,4 minutes
+dev,direct,What is the wind alert threshold for the Roof weather station?,R16,wind alert threshold,62 km/h
+test,direct,Roof / weather station - what is its rain sampling interval?,R16,rain sampling interval,20 seconds
+dev,direct,What is the wind alert threshold for the Garden weather station?,R17,wind alert threshold,44 km/h
+test,direct,Garden / weather station - what is its rain sampling interval?,R17,rain sampling interval,1 minute
+dev,direct,What is the moisture floor for the Garden soil probe?,R18,moisture floor,28 percent
+test,direct,Garden / soil probe - what is its sampling interval?,R18,sampling interval,12 minutes
+dev,direct,What is the moisture floor for the Court soil probe?,R19,moisture floor,35 percent
+test,direct,Court / soil probe - what is its sampling interval?,R19,sampling interval,5 minutes
+dev,direct,What is the dimming delay for the Court light controller?,R20,dimming delay,9 minutes
+test,direct,Court / light controller - what is its brightness floor?,R20,brightness floor,22 percent
+dev,direct,What is the dimming delay for the Studio light controller?,R21,dimming delay,4 minutes
+test,direct,Studio / light controller - what is its brightness floor?,R21,brightness floor,12 percent
+dev,direct,What is the demand window for the Annex power meter?,R22,demand window,15 minutes
+test,direct,Annex / power meter - what is its load alert threshold?,R22,load alert threshold,34 kW
+dev,direct,What is the demand window for the Workshop power meter?,R23,demand window,10 minutes
+test,direct,Workshop / power meter - what is its load alert threshold?,R23,load alert threshold,58 kW
+dev,direct,What is the CO2 sampling interval for the Workshop air monitor?,R24,CO2 sampling interval,15 seconds
+test,direct,Workshop / air monitor - what is its ventilation alert threshold?,R24,ventilation alert threshold,1100 ppm
+dev,unknown,What is the Dock gateway password?,,,
+dev,unknown,What is the Garage gateway reconnect delay?,,,
+dev,unknown,What is the battery warning threshold for the door sensor?,,,
+dev,unknown,What is the Vault door sensor warranty?,,,
+test,paraphrase,How many events can the Dock gateway store offline?,R05,offline buffer capacity,12000 events
+test,paraphrase,How often does Library sample CO2?,R02,CO2 sampling interval,90 seconds
+test,paraphrase,When does the Vault door warn of low battery?,R09,battery warning threshold,25 percent
+test,paraphrase,How long until Studio lights dim?,R21,dimming delay,4 minutes
+test,paraphrase,How frequently should Archive humidity be calibrated?,R11,calibration interval,30 days
+test,paraphrase,What is the maximum humidity in Vault?,R10,humidity ceiling,55 percent
+test,paraphrase,How long before the Annex gateway retries connection?,R06,reconnect delay,40 seconds
+test,paraphrase,How often does the Basement leak detector run diagnostics?,R13,self test interval,14 days
+test,paraphrase,What is the minimum moisture for Garden soil?,R18,moisture floor,28 percent
+test,paraphrase,How often is the Atrium counter heartbeat sent?,R03,heartbeat interval,45 seconds
+test,paraphrase,When does Workshop trigger a power overload warning?,R23,load alert threshold,58 kW
+test,paraphrase,What is the rain measurement cadence on the Roof?,R16,rain sampling interval,20 seconds
+test,unknown,What is the reconnect delay for the South gateway?,,,
+test,unknown,How much does a Dock gateway cost?,,,
+test,unknown,What is the wind alert threshold?,,,
+test,unknown,What is the battery life of the Dock door sensor?,,,
+test,unknown,How long is the Studio camera dimming delay?,,,
+test,unknown,What firmware powers the Archive humidity probe?,,,
+test,unknown,What is the CO2 sampling interval in the Vault?,,,
+test,unknown,What is the Annex power meter serial number?,,,
