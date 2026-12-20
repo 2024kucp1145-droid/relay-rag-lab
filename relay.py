@@ -86,7 +86,7 @@ def ask(question, mode="guarded", generate=None):
             return dict(out, answer="Specify one matching site.")
         if best < 0.5 or best == second:
             return dict(out, answer="Could not identify a unique setting.")
-    value = generate(book, question) if generate else book.fields[field]
+    value = generate(book, question, field) if generate else book.fields[field]
     if not value or value.lower() == "unknown":
         return out
     out["claim"] = [book.id, field, value]

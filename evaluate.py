@@ -46,8 +46,9 @@ def main(neural=False):
         data = list(csv.DictReader(f))
     modes = {"bm25": None, "boosted": None, "guarded": None}
     if neural:
+        from functools import partial
         from neural import predict
-        modes = {"flan": predict}
+        modes = {"flan": predict, "focused": partial(predict, focused=True)}
     table = ["| Split | Mode | Hit@1 | Hit@3 | Faithful | Exact | Refusal |",
              "|---|---|---|---|---|---|---|"]
     for mode, generate in modes.items():
