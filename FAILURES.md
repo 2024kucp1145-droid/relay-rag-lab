@@ -4,7 +4,7 @@
 
 ### 1 · The top three concealed a ranking error
 
-Plain BM25 retrieved the expected document somewhere in the top three for every answerable test case. It ranked one second or third. Only rank one reaches generation, so Hit@3 alone hides that error. Weighting the site and title and normalizing aliases together raised Hit@1 from 35 to 36. The experiment cannot assign that gain to either change individually.
+Plain BM25 retrieved the expected document somewhere in the top three for every answerable test case. For “How long until Studio lights dim?” R04 and R21 tied at 2.36401. File order put the occupancy counter ahead of the light controller. Only rank one reaches generation, so Hit@3 alone hides that error. Weighting the site and title and normalizing aliases together raised Hit@1 from 35 to 36. The experiment cannot assign that gain to either change individually.
 
 ### 2 · The generator copied the wrong span
 
@@ -19,4 +19,3 @@ The boosted template answered all eight unknowns. The guard rejected five but re
 The guard still accepts a Studio camera question because the site and “dimming delay” match [R21](corpus/R21.md). The returned light-controller fact passes source support. This explains how perfect template faithfulness coexists with three false answers on eight unknowns.
 
 **Next test.** Require consistent device identity when a question names a device. Score matched wrong-device pairs alongside short legitimate queries that omit the device. A blanket requirement could reject useful questions like “How often does Library sample CO2?”
-
