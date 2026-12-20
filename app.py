@@ -10,7 +10,7 @@ EXAMPLES = ["How long until Studio lights dim?", "What is the wind alert thresho
 
 def page(question):
     cards = []
-    for mode in ("bm25", "guarded"):
+    for mode in ("guarded", "identity"):
         result = ask(question, mode)
         links = ""
         for i, (key, score) in enumerate(result["hits"]):

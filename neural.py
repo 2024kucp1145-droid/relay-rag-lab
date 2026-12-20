@@ -1,25 +1,28 @@
 """Local greedy decoding with quantized FLAN-T5. Never reads the gold labels."""
-import numpy as np
-import onnxruntime as ort
-from tokenizers import Tokenizer
+from functools import cache
 from relay import ROOT
 
 MODEL = ROOT / "model"
-opts = ort.SessionOptions()
-opts.intra_op_num_threads = 2
 
 
-def session(part):
-    return ort.InferenceSession(str(MODEL / f"{part}_model_quantized.onnx"),
-                                opts, providers=["CPUExecutionProvider"])
-
-
-encoder = session("encoder")
-decoder = session("decoder")
-tokenizer = Tokenizer.from_file(str(MODEL / "tokenizer.json"))
+@cache
+def load():
+    files = [MODEL / f"{name}_model_quantized.onnx" for name in ("encoder", "decoder")]
+    tokenizer = MODEL / "tokenizer.json"
+    if not all(p.is_file() for p in [*files, tokenizer]):
+        raise FileNotFoundError("Missing FLAN files. Run python fetch_model.py")
+    import onnxruntime as ort
+    from tokenizers import Tokenizer
+    import numpy as np
+    opts = ort.SessionOptions()
+    opts.intra_op_num_threads = 2
+    encoder, decoder = (ort.InferenceSession(str(p), opts, providers=["CPUExecutionProvider"])
+                        for p in files)
+    return encoder, decoder, Tokenizer.from_file(str(tokenizer)), np
 
 
 def predict(book, question, field, focused=False):
+    encoder, decoder, tokenizer, np = load()
     context = f"{field}: {book.fields[field]}" if focused else book.body
     prompt = (f"Answer with only the value and unit from the context.\n"
               f"Context: {context}\nQuestion: {question}\nAnswer:")
@@ -37,5 +40,5 @@ def predict(book, question, field, focused=False):
         if nxt == tokenizer.token_to_id("</s>"):
             break
         tokens.append(nxt)
-    return tokenizer.decode(tokens).strip()
+    return tokenizer.decode(tokens, skip_special_tokens=True).strip()
 

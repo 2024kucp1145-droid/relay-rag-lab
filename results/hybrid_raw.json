@@ -1,0 +1,2218 @@
+[
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the CO2 sampling interval for the Atrium air monitor?",
+    "doc": "R01",
+    "field": "CO2 sampling interval",
+    "value": "30 seconds",
+    "hits": [
+      [
+        "R01",
+        0.0327869
+      ],
+      [
+        "R02",
+        0.0322581
+      ],
+      [
+        "R24",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R01",
+      "CO2 sampling interval",
+      "30 seconds"
+    ],
+    "answer": "The CO2 sampling interval for the Atrium air monitor is 30 seconds. [R01]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Atrium / air monitor - what is its ventilation alert threshold?",
+    "doc": "R01",
+    "field": "ventilation alert threshold",
+    "value": "950 ppm",
+    "hits": [
+      [
+        "R01",
+        0.0327869
+      ],
+      [
+        "R02",
+        0.032002
+      ],
+      [
+        "R24",
+        0.032002
+      ]
+    ],
+    "claim": [
+      "R01",
+      "ventilation alert threshold",
+      "950 ppm"
+    ],
+    "answer": "The ventilation alert threshold for the Atrium air monitor is 950 ppm. [R01]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the CO2 sampling interval for the Library air monitor?",
+    "doc": "R02",
+    "field": "CO2 sampling interval",
+    "value": "90 seconds",
+    "hits": [
+      [
+        "R02",
+        0.0327869
+      ],
+      [
+        "R24",
+        0.0322581
+      ],
+      [
+        "R01",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R02",
+      "CO2 sampling interval",
+      "90 seconds"
+    ],
+    "answer": "The CO2 sampling interval for the Library air monitor is 90 seconds. [R02]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Library / air monitor - what is its ventilation alert threshold?",
+    "doc": "R02",
+    "field": "ventilation alert threshold",
+    "value": "800 ppm",
+    "hits": [
+      [
+        "R02",
+        0.0327869
+      ],
+      [
+        "R24",
+        0.0322581
+      ],
+      [
+        "R01",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R02",
+      "ventilation alert threshold",
+      "800 ppm"
+    ],
+    "answer": "The ventilation alert threshold for the Library air monitor is 800 ppm. [R02]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the heartbeat interval for the Atrium occupancy counter?",
+    "doc": "R03",
+    "field": "heartbeat interval",
+    "value": "45 seconds",
+    "hits": [
+      [
+        "R03",
+        0.0327869
+      ],
+      [
+        "R04",
+        0.032002
+      ],
+      [
+        "R01",
+        0.031754
+      ]
+    ],
+    "claim": [
+      "R03",
+      "heartbeat interval",
+      "45 seconds"
+    ],
+    "answer": "The heartbeat interval for the Atrium occupancy counter is 45 seconds. [R03]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Atrium / occupancy counter - what is its vacancy delay?",
+    "doc": "R03",
+    "field": "vacancy delay",
+    "value": "8 minutes",
+    "hits": [
+      [
+        "R03",
+        0.0327869
+      ],
+      [
+        "R04",
+        0.0322581
+      ],
+      [
+        "R01",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R03",
+      "vacancy delay",
+      "8 minutes"
+    ],
+    "answer": "The vacancy delay for the Atrium occupancy counter is 8 minutes. [R03]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the heartbeat interval for the Studio occupancy counter?",
+    "doc": "R04",
+    "field": "heartbeat interval",
+    "value": "20 seconds",
+    "hits": [
+      [
+        "R04",
+        0.0327869
+      ],
+      [
+        "R03",
+        0.0322581
+      ],
+      [
+        "R21",
+        0.0310096
+      ]
+    ],
+    "claim": [
+      "R04",
+      "heartbeat interval",
+      "20 seconds"
+    ],
+    "answer": "The heartbeat interval for the Studio occupancy counter is 20 seconds. [R04]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Studio / occupancy counter - what is its vacancy delay?",
+    "doc": "R04",
+    "field": "vacancy delay",
+    "value": "3 minutes",
+    "hits": [
+      [
+        "R04",
+        0.0327869
+      ],
+      [
+        "R03",
+        0.0322581
+      ],
+      [
+        "R21",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R04",
+      "vacancy delay",
+      "3 minutes"
+    ],
+    "answer": "The vacancy delay for the Studio occupancy counter is 3 minutes. [R04]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the offline buffer capacity for the Dock gateway?",
+    "doc": "R05",
+    "field": "offline buffer capacity",
+    "value": "12000 events",
+    "hits": [
+      [
+        "R05",
+        0.0327869
+      ],
+      [
+        "R06",
+        0.0322581
+      ],
+      [
+        "R07",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R05",
+      "offline buffer capacity",
+      "12000 events"
+    ],
+    "answer": "The offline buffer capacity for the Dock gateway is 12000 events. [R05]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Dock / gateway - what is its reconnect delay?",
+    "doc": "R05",
+    "field": "reconnect delay",
+    "value": "15 seconds",
+    "hits": [
+      [
+        "R05",
+        0.0327869
+      ],
+      [
+        "R06",
+        0.032002
+      ],
+      [
+        "R07",
+        0.032002
+      ]
+    ],
+    "claim": [
+      "R05",
+      "reconnect delay",
+      "15 seconds"
+    ],
+    "answer": "The reconnect delay for the Dock gateway is 15 seconds. [R05]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the offline buffer capacity for the Annex gateway?",
+    "doc": "R06",
+    "field": "offline buffer capacity",
+    "value": "6000 events",
+    "hits": [
+      [
+        "R06",
+        0.0327869
+      ],
+      [
+        "R05",
+        0.032002
+      ],
+      [
+        "R07",
+        0.032002
+      ]
+    ],
+    "claim": [
+      "R06",
+      "offline buffer capacity",
+      "6000 events"
+    ],
+    "answer": "The offline buffer capacity for the Annex gateway is 6000 events. [R06]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Annex / gateway - what is its reconnect delay?",
+    "doc": "R06",
+    "field": "reconnect delay",
+    "value": "40 seconds",
+    "hits": [
+      [
+        "R06",
+        0.0327869
+      ],
+      [
+        "R05",
+        0.032002
+      ],
+      [
+        "R07",
+        0.032002
+      ]
+    ],
+    "claim": [
+      "R06",
+      "reconnect delay",
+      "40 seconds"
+    ],
+    "answer": "The reconnect delay for the Annex gateway is 40 seconds. [R06]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the offline buffer capacity for the Library gateway?",
+    "doc": "R07",
+    "field": "offline buffer capacity",
+    "value": "9000 events",
+    "hits": [
+      [
+        "R07",
+        0.0327869
+      ],
+      [
+        "R05",
+        0.032002
+      ],
+      [
+        "R06",
+        0.032002
+      ]
+    ],
+    "claim": [
+      "R07",
+      "offline buffer capacity",
+      "9000 events"
+    ],
+    "answer": "The offline buffer capacity for the Library gateway is 9000 events. [R07]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Library / gateway - what is its reconnect delay?",
+    "doc": "R07",
+    "field": "reconnect delay",
+    "value": "25 seconds",
+    "hits": [
+      [
+        "R07",
+        0.0327869
+      ],
+      [
+        "R05",
+        0.032002
+      ],
+      [
+        "R06",
+        0.032002
+      ]
+    ],
+    "claim": [
+      "R07",
+      "reconnect delay",
+      "25 seconds"
+    ],
+    "answer": "The reconnect delay for the Library gateway is 25 seconds. [R07]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the open alert delay for the Dock door sensor?",
+    "doc": "R08",
+    "field": "open alert delay",
+    "value": "2 minutes",
+    "hits": [
+      [
+        "R08",
+        0.0327869
+      ],
+      [
+        "R09",
+        0.0322581
+      ],
+      [
+        "R05",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R08",
+      "open alert delay",
+      "2 minutes"
+    ],
+    "answer": "The open alert delay for the Dock door sensor is 2 minutes. [R08]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Dock / door sensor - what is its battery warning threshold?",
+    "doc": "R08",
+    "field": "battery warning threshold",
+    "value": "18 percent",
+    "hits": [
+      [
+        "R08",
+        0.0327869
+      ],
+      [
+        "R09",
+        0.0322581
+      ],
+      [
+        "R22",
+        0.03125
+      ]
+    ],
+    "claim": [
+      "R08",
+      "battery warning threshold",
+      "18 percent"
+    ],
+    "answer": "The battery warning threshold for the Dock door sensor is 18 percent. [R08]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the open alert delay for the Vault door sensor?",
+    "doc": "R09",
+    "field": "open alert delay",
+    "value": "10 seconds",
+    "hits": [
+      [
+        "R09",
+        0.0327869
+      ],
+      [
+        "R08",
+        0.0322581
+      ],
+      [
+        "R10",
+        0.0307765
+      ]
+    ],
+    "claim": [
+      "R09",
+      "open alert delay",
+      "10 seconds"
+    ],
+    "answer": "The open alert delay for the Vault door sensor is 10 seconds. [R09]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Vault / door sensor - what is its battery warning threshold?",
+    "doc": "R09",
+    "field": "battery warning threshold",
+    "value": "25 percent",
+    "hits": [
+      [
+        "R09",
+        0.0327869
+      ],
+      [
+        "R08",
+        0.0322581
+      ],
+      [
+        "R10",
+        0.0312576
+      ]
+    ],
+    "claim": [
+      "R09",
+      "battery warning threshold",
+      "25 percent"
+    ],
+    "answer": "The battery warning threshold for the Vault door sensor is 25 percent. [R09]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the humidity ceiling for the Vault humidity probe?",
+    "doc": "R10",
+    "field": "humidity ceiling",
+    "value": "55 percent",
+    "hits": [
+      [
+        "R10",
+        0.0325225
+      ],
+      [
+        "R11",
+        0.0325225
+      ],
+      [
+        "R19",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R10",
+      "humidity ceiling",
+      "55 percent"
+    ],
+    "answer": "The humidity ceiling for the Vault humidity probe is 55 percent. [R10]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Vault / humidity probe - what is its calibration interval?",
+    "doc": "R10",
+    "field": "calibration interval",
+    "value": "60 days",
+    "hits": [
+      [
+        "R10",
+        0.0327869
+      ],
+      [
+        "R11",
+        0.0322581
+      ],
+      [
+        "R18",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R10",
+      "calibration interval",
+      "60 days"
+    ],
+    "answer": "The calibration interval for the Vault humidity probe is 60 days. [R10]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the humidity ceiling for the Archive humidity probe?",
+    "doc": "R11",
+    "field": "humidity ceiling",
+    "value": "48 percent",
+    "hits": [
+      [
+        "R11",
+        0.0327869
+      ],
+      [
+        "R10",
+        0.0322581
+      ],
+      [
+        "R19",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R11",
+      "humidity ceiling",
+      "48 percent"
+    ],
+    "answer": "The humidity ceiling for the Archive humidity probe is 48 percent. [R11]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Archive / humidity probe - what is its calibration interval?",
+    "doc": "R11",
+    "field": "calibration interval",
+    "value": "30 days",
+    "hits": [
+      [
+        "R11",
+        0.0327869
+      ],
+      [
+        "R10",
+        0.0322581
+      ],
+      [
+        "R19",
+        0.0312576
+      ]
+    ],
+    "claim": [
+      "R11",
+      "calibration interval",
+      "30 days"
+    ],
+    "answer": "The calibration interval for the Archive humidity probe is 30 days. [R11]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the self test interval for the Archive leak detector?",
+    "doc": "R12",
+    "field": "self test interval",
+    "value": "7 days",
+    "hits": [
+      [
+        "R12",
+        0.0327869
+      ],
+      [
+        "R13",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R12",
+      "self test interval",
+      "7 days"
+    ],
+    "answer": "The self test interval for the Archive leak detector is 7 days. [R12]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Archive / leak detector - what is its alarm repeat interval?",
+    "doc": "R12",
+    "field": "alarm repeat interval",
+    "value": "5 minutes",
+    "hits": [
+      [
+        "R12",
+        0.0327869
+      ],
+      [
+        "R13",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.0305789
+      ]
+    ],
+    "claim": [
+      "R12",
+      "alarm repeat interval",
+      "5 minutes"
+    ],
+    "answer": "The alarm repeat interval for the Archive leak detector is 5 minutes. [R12]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the self test interval for the Basement leak detector?",
+    "doc": "R13",
+    "field": "self test interval",
+    "value": "14 days",
+    "hits": [
+      [
+        "R13",
+        0.0327869
+      ],
+      [
+        "R12",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R13",
+      "self test interval",
+      "14 days"
+    ],
+    "answer": "The self test interval for the Basement leak detector is 14 days. [R13]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Basement / leak detector - what is its alarm repeat interval?",
+    "doc": "R13",
+    "field": "alarm repeat interval",
+    "value": "2 minutes",
+    "hits": [
+      [
+        "R13",
+        0.0327869
+      ],
+      [
+        "R12",
+        0.0322581
+      ],
+      [
+        "R14",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R13",
+      "alarm repeat interval",
+      "2 minutes"
+    ],
+    "answer": "The alarm repeat interval for the Basement leak detector is 2 minutes. [R13]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the cycle timeout for the Basement pump controller?",
+    "doc": "R14",
+    "field": "cycle timeout",
+    "value": "75 seconds",
+    "hits": [
+      [
+        "R14",
+        0.0327869
+      ],
+      [
+        "R15",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R14",
+      "cycle timeout",
+      "75 seconds"
+    ],
+    "answer": "The cycle timeout for the Basement pump controller is 75 seconds. [R14]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Basement / pump controller - what is its restart delay?",
+    "doc": "R14",
+    "field": "restart delay",
+    "value": "6 minutes",
+    "hits": [
+      [
+        "R14",
+        0.0327869
+      ],
+      [
+        "R15",
+        0.0322581
+      ],
+      [
+        "R13",
+        0.0312576
+      ]
+    ],
+    "claim": [
+      "R14",
+      "restart delay",
+      "6 minutes"
+    ],
+    "answer": "The restart delay for the Basement pump controller is 6 minutes. [R14]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the cycle timeout for the Roof pump controller?",
+    "doc": "R15",
+    "field": "cycle timeout",
+    "value": "50 seconds",
+    "hits": [
+      [
+        "R15",
+        0.0327869
+      ],
+      [
+        "R14",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R15",
+      "cycle timeout",
+      "50 seconds"
+    ],
+    "answer": "The cycle timeout for the Roof pump controller is 50 seconds. [R15]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Roof / pump controller - what is its restart delay?",
+    "doc": "R15",
+    "field": "restart delay",
+    "value": "4 minutes",
+    "hits": [
+      [
+        "R15",
+        0.0327869
+      ],
+      [
+        "R14",
+        0.0322581
+      ],
+      [
+        "R16",
+        0.0307692
+      ]
+    ],
+    "claim": [
+      "R15",
+      "restart delay",
+      "4 minutes"
+    ],
+    "answer": "The restart delay for the Roof pump controller is 4 minutes. [R15]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the wind alert threshold for the Roof weather station?",
+    "doc": "R16",
+    "field": "wind alert threshold",
+    "value": "62 km/h",
+    "hits": [
+      [
+        "R16",
+        0.0327869
+      ],
+      [
+        "R17",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.0310245
+      ]
+    ],
+    "claim": [
+      "R16",
+      "wind alert threshold",
+      "62 km/h"
+    ],
+    "answer": "The wind alert threshold for the Roof weather station is 62 km/h. [R16]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Roof / weather station - what is its rain sampling interval?",
+    "doc": "R16",
+    "field": "rain sampling interval",
+    "value": "20 seconds",
+    "hits": [
+      [
+        "R16",
+        0.0327869
+      ],
+      [
+        "R17",
+        0.0322581
+      ],
+      [
+        "R18",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R16",
+      "rain sampling interval",
+      "20 seconds"
+    ],
+    "answer": "The rain sampling interval for the Roof weather station is 20 seconds. [R16]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the wind alert threshold for the Garden weather station?",
+    "doc": "R17",
+    "field": "wind alert threshold",
+    "value": "44 km/h",
+    "hits": [
+      [
+        "R17",
+        0.0327869
+      ],
+      [
+        "R16",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.0310245
+      ]
+    ],
+    "claim": [
+      "R17",
+      "wind alert threshold",
+      "44 km/h"
+    ],
+    "answer": "The wind alert threshold for the Garden weather station is 44 km/h. [R17]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Garden / weather station - what is its rain sampling interval?",
+    "doc": "R17",
+    "field": "rain sampling interval",
+    "value": "1 minute",
+    "hits": [
+      [
+        "R17",
+        0.0327869
+      ],
+      [
+        "R16",
+        0.0322581
+      ],
+      [
+        "R18",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R17",
+      "rain sampling interval",
+      "1 minute"
+    ],
+    "answer": "The rain sampling interval for the Garden weather station is 1 minute. [R17]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the moisture floor for the Garden soil probe?",
+    "doc": "R18",
+    "field": "moisture floor",
+    "value": "28 percent",
+    "hits": [
+      [
+        "R18",
+        0.0327869
+      ],
+      [
+        "R19",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R18",
+      "moisture floor",
+      "28 percent"
+    ],
+    "answer": "The moisture floor for the Garden soil probe is 28 percent. [R18]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Garden / soil probe - what is its sampling interval?",
+    "doc": "R18",
+    "field": "sampling interval",
+    "value": "12 minutes",
+    "hits": [
+      [
+        "R18",
+        0.0327869
+      ],
+      [
+        "R19",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R18",
+      "sampling interval",
+      "12 minutes"
+    ],
+    "answer": "The sampling interval for the Garden soil probe is 12 minutes. [R18]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the moisture floor for the Court soil probe?",
+    "doc": "R19",
+    "field": "moisture floor",
+    "value": "35 percent",
+    "hits": [
+      [
+        "R19",
+        0.0327869
+      ],
+      [
+        "R18",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R19",
+      "moisture floor",
+      "35 percent"
+    ],
+    "answer": "The moisture floor for the Court soil probe is 35 percent. [R19]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Court / soil probe - what is its sampling interval?",
+    "doc": "R19",
+    "field": "sampling interval",
+    "value": "5 minutes",
+    "hits": [
+      [
+        "R19",
+        0.0327869
+      ],
+      [
+        "R18",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R19",
+      "sampling interval",
+      "5 minutes"
+    ],
+    "answer": "The sampling interval for the Court soil probe is 5 minutes. [R19]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the dimming delay for the Court light controller?",
+    "doc": "R20",
+    "field": "dimming delay",
+    "value": "9 minutes",
+    "hits": [
+      [
+        "R20",
+        0.0327869
+      ],
+      [
+        "R21",
+        0.0322581
+      ],
+      [
+        "R15",
+        0.0310245
+      ]
+    ],
+    "claim": [
+      "R20",
+      "dimming delay",
+      "9 minutes"
+    ],
+    "answer": "The dimming delay for the Court light controller is 9 minutes. [R20]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Court / light controller - what is its brightness floor?",
+    "doc": "R20",
+    "field": "brightness floor",
+    "value": "22 percent",
+    "hits": [
+      [
+        "R20",
+        0.0327869
+      ],
+      [
+        "R21",
+        0.0322581
+      ],
+      [
+        "R19",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R20",
+      "brightness floor",
+      "22 percent"
+    ],
+    "answer": "The brightness floor for the Court light controller is 22 percent. [R20]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the dimming delay for the Studio light controller?",
+    "doc": "R21",
+    "field": "dimming delay",
+    "value": "4 minutes",
+    "hits": [
+      [
+        "R21",
+        0.0327869
+      ],
+      [
+        "R20",
+        0.0322581
+      ],
+      [
+        "R04",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R21",
+      "dimming delay",
+      "4 minutes"
+    ],
+    "answer": "The dimming delay for the Studio light controller is 4 minutes. [R21]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Studio / light controller - what is its brightness floor?",
+    "doc": "R21",
+    "field": "brightness floor",
+    "value": "12 percent",
+    "hits": [
+      [
+        "R21",
+        0.0327869
+      ],
+      [
+        "R20",
+        0.0322581
+      ],
+      [
+        "R04",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R21",
+      "brightness floor",
+      "12 percent"
+    ],
+    "answer": "The brightness floor for the Studio light controller is 12 percent. [R21]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the demand window for the Annex power meter?",
+    "doc": "R22",
+    "field": "demand window",
+    "value": "15 minutes",
+    "hits": [
+      [
+        "R22",
+        0.0327869
+      ],
+      [
+        "R23",
+        0.0322581
+      ],
+      [
+        "R04",
+        0.03031
+      ]
+    ],
+    "claim": [
+      "R22",
+      "demand window",
+      "15 minutes"
+    ],
+    "answer": "The demand window for the Annex power meter is 15 minutes. [R22]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Annex / power meter - what is its load alert threshold?",
+    "doc": "R22",
+    "field": "load alert threshold",
+    "value": "34 kW",
+    "hits": [
+      [
+        "R22",
+        0.0327869
+      ],
+      [
+        "R23",
+        0.0322581
+      ],
+      [
+        "R08",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R22",
+      "load alert threshold",
+      "34 kW"
+    ],
+    "answer": "The load alert threshold for the Annex power meter is 34 kW. [R22]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the demand window for the Workshop power meter?",
+    "doc": "R23",
+    "field": "demand window",
+    "value": "10 minutes",
+    "hits": [
+      [
+        "R23",
+        0.0327869
+      ],
+      [
+        "R22",
+        0.0322581
+      ],
+      [
+        "R24",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R23",
+      "demand window",
+      "10 minutes"
+    ],
+    "answer": "The demand window for the Workshop power meter is 10 minutes. [R23]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Workshop / power meter - what is its load alert threshold?",
+    "doc": "R23",
+    "field": "load alert threshold",
+    "value": "58 kW",
+    "hits": [
+      [
+        "R23",
+        0.0327869
+      ],
+      [
+        "R22",
+        0.0322581
+      ],
+      [
+        "R08",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R23",
+      "load alert threshold",
+      "58 kW"
+    ],
+    "answer": "The load alert threshold for the Workshop power meter is 58 kW. [R23]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "direct",
+    "question": "What is the CO2 sampling interval for the Workshop air monitor?",
+    "doc": "R24",
+    "field": "CO2 sampling interval",
+    "value": "15 seconds",
+    "hits": [
+      [
+        "R24",
+        0.0327869
+      ],
+      [
+        "R02",
+        0.0322581
+      ],
+      [
+        "R01",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R24",
+      "CO2 sampling interval",
+      "15 seconds"
+    ],
+    "answer": "The CO2 sampling interval for the Workshop air monitor is 15 seconds. [R24]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "direct",
+    "question": "Workshop / air monitor - what is its ventilation alert threshold?",
+    "doc": "R24",
+    "field": "ventilation alert threshold",
+    "value": "1100 ppm",
+    "hits": [
+      [
+        "R24",
+        0.0327869
+      ],
+      [
+        "R02",
+        0.0322581
+      ],
+      [
+        "R01",
+        0.031746
+      ]
+    ],
+    "claim": [
+      "R24",
+      "ventilation alert threshold",
+      "1100 ppm"
+    ],
+    "answer": "The ventilation alert threshold for the Workshop air monitor is 1100 ppm. [R24]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "unknown",
+    "question": "What is the Dock gateway password?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R05",
+        0.0327869
+      ],
+      [
+        "R06",
+        0.032002
+      ],
+      [
+        "R08",
+        0.032002
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "unknown",
+    "question": "What is the Garage gateway reconnect delay?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R06",
+        0.0325225
+      ],
+      [
+        "R05",
+        0.0322665
+      ],
+      [
+        "R07",
+        0.032002
+      ]
+    ],
+    "claim": null,
+    "answer": "Specify one matching site.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "unknown",
+    "question": "What is the battery warning threshold for the door sensor?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R08",
+        0.0325225
+      ],
+      [
+        "R09",
+        0.0325225
+      ],
+      [
+        "R02",
+        0.03125
+      ]
+    ],
+    "claim": null,
+    "answer": "Specify one matching site.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "dev",
+    "kind": "unknown",
+    "question": "What is the Vault door sensor warranty?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R09",
+        0.0327869
+      ],
+      [
+        "R08",
+        0.0322581
+      ],
+      [
+        "R10",
+        0.031746
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "How many events can the Dock gateway store offline?",
+    "doc": "R05",
+    "field": "offline buffer capacity",
+    "value": "12000 events",
+    "hits": [
+      [
+        "R05",
+        0.0327869
+      ],
+      [
+        "R06",
+        0.0322581
+      ],
+      [
+        "R07",
+        0.031746
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "How often does Library sample CO2?",
+    "doc": "R02",
+    "field": "CO2 sampling interval",
+    "value": "90 seconds",
+    "hits": [
+      [
+        "R02",
+        0.0327869
+      ],
+      [
+        "R24",
+        0.032002
+      ],
+      [
+        "R01",
+        0.031498
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "When does the Vault door warn of low battery?",
+    "doc": "R09",
+    "field": "battery warning threshold",
+    "value": "25 percent",
+    "hits": [
+      [
+        "R09",
+        0.0327869
+      ],
+      [
+        "R08",
+        0.0322581
+      ],
+      [
+        "R10",
+        0.031498
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "How long until Studio lights dim?",
+    "doc": "R21",
+    "field": "dimming delay",
+    "value": "4 minutes",
+    "hits": [
+      [
+        "R21",
+        0.0325225
+      ],
+      [
+        "R04",
+        0.0322665
+      ],
+      [
+        "R20",
+        0.016129
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "How frequently should Archive humidity be calibrated?",
+    "doc": "R11",
+    "field": "calibration interval",
+    "value": "30 days",
+    "hits": [
+      [
+        "R11",
+        0.0327869
+      ],
+      [
+        "R10",
+        0.0322581
+      ],
+      [
+        "R12",
+        0.0312576
+      ]
+    ],
+    "claim": null,
+    "answer": "Name a setting independently of the device.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "What is the maximum humidity in Vault?",
+    "doc": "R10",
+    "field": "humidity ceiling",
+    "value": "55 percent",
+    "hits": [
+      [
+        "R10",
+        0.0327869
+      ],
+      [
+        "R11",
+        0.0322581
+      ],
+      [
+        "R19",
+        0.0305789
+      ]
+    ],
+    "claim": null,
+    "answer": "Name a setting independently of the device.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "How long before the Annex gateway retries connection?",
+    "doc": "R06",
+    "field": "reconnect delay",
+    "value": "40 seconds",
+    "hits": [
+      [
+        "R06",
+        0.0327869
+      ],
+      [
+        "R05",
+        0.031746
+      ],
+      [
+        "R07",
+        0.0315136
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "How often does the Basement leak detector run diagnostics?",
+    "doc": "R13",
+    "field": "self test interval",
+    "value": "14 days",
+    "hits": [
+      [
+        "R13",
+        0.0327869
+      ],
+      [
+        "R12",
+        0.0322581
+      ],
+      [
+        "R14",
+        0.031498
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "What is the minimum moisture for Garden soil?",
+    "doc": "R18",
+    "field": "moisture floor",
+    "value": "28 percent",
+    "hits": [
+      [
+        "R18",
+        0.0327869
+      ],
+      [
+        "R19",
+        0.0322581
+      ],
+      [
+        "R11",
+        0.031498
+      ]
+    ],
+    "claim": [
+      "R18",
+      "moisture floor",
+      "28 percent"
+    ],
+    "answer": "The moisture floor for the Garden soil probe is 28 percent. [R18]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "How often is the Atrium counter heartbeat sent?",
+    "doc": "R03",
+    "field": "heartbeat interval",
+    "value": "45 seconds",
+    "hits": [
+      [
+        "R03",
+        0.0327869
+      ],
+      [
+        "R01",
+        0.032002
+      ],
+      [
+        "R04",
+        0.032002
+      ]
+    ],
+    "claim": [
+      "R03",
+      "heartbeat interval",
+      "45 seconds"
+    ],
+    "answer": "The heartbeat interval for the Atrium occupancy counter is 45 seconds. [R03]",
+    "hit1": true,
+    "hit3": true,
+    "faithful": true,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "When does Workshop trigger a power overload warning?",
+    "doc": "R23",
+    "field": "load alert threshold",
+    "value": "58 kW",
+    "hits": [
+      [
+        "R23",
+        0.0327869
+      ],
+      [
+        "R22",
+        0.0322581
+      ],
+      [
+        "R08",
+        0.031746
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "paraphrase",
+    "question": "What is the rain measurement cadence on the Roof?",
+    "doc": "R16",
+    "field": "rain sampling interval",
+    "value": "20 seconds",
+    "hits": [
+      [
+        "R16",
+        0.0327869
+      ],
+      [
+        "R17",
+        0.032002
+      ],
+      [
+        "R15",
+        0.0315136
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": true,
+    "hit3": true,
+    "faithful": null,
+    "correct": false
+  },
+  {
+    "split": "test",
+    "kind": "unknown",
+    "question": "What is the reconnect delay for the South gateway?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R05",
+        0.0322665
+      ],
+      [
+        "R07",
+        0.0322665
+      ],
+      [
+        "R06",
+        0.0322581
+      ]
+    ],
+    "claim": null,
+    "answer": "Specify one matching site.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "unknown",
+    "question": "How much does a Dock gateway cost?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R05",
+        0.0327869
+      ],
+      [
+        "R06",
+        0.0322581
+      ],
+      [
+        "R07",
+        0.031498
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "unknown",
+    "question": "What is the wind alert threshold?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R17",
+        0.0327869
+      ],
+      [
+        "R16",
+        0.0322581
+      ],
+      [
+        "R02",
+        0.0312576
+      ]
+    ],
+    "claim": null,
+    "answer": "Specify one matching site.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "unknown",
+    "question": "What is the battery life of the Dock door sensor?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R08",
+        0.0327869
+      ],
+      [
+        "R09",
+        0.0322581
+      ],
+      [
+        "R05",
+        0.031746
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "unknown",
+    "question": "How long is the Studio camera dimming delay?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R21",
+        0.0327869
+      ],
+      [
+        "R04",
+        0.032002
+      ],
+      [
+        "R20",
+        0.032002
+      ]
+    ],
+    "claim": null,
+    "answer": "Device does not match this runbook.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "unknown",
+    "question": "What firmware powers the Archive humidity probe?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R11",
+        0.0327869
+      ],
+      [
+        "R10",
+        0.0322581
+      ],
+      [
+        "R12",
+        0.031498
+      ]
+    ],
+    "claim": null,
+    "answer": "Name a setting independently of the device.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "unknown",
+    "question": "What is the CO2 sampling interval in the Vault?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R02",
+        0.0327869
+      ],
+      [
+        "R01",
+        0.032002
+      ],
+      [
+        "R24",
+        0.032002
+      ]
+    ],
+    "claim": null,
+    "answer": "Specify one matching site.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  },
+  {
+    "split": "test",
+    "kind": "unknown",
+    "question": "What is the Annex power meter serial number?",
+    "doc": "",
+    "field": "",
+    "value": "",
+    "hits": [
+      [
+        "R22",
+        0.0327869
+      ],
+      [
+        "R23",
+        0.0322581
+      ],
+      [
+        "R14",
+        0.030303
+      ]
+    ],
+    "claim": null,
+    "answer": "Could not identify a unique setting.",
+    "hit1": null,
+    "hit3": null,
+    "faithful": null,
+    "correct": true
+  }
+]

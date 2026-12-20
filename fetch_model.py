@@ -1,4 +1,4 @@
-"""Fetch the three model artifacts used in the experiment and check their bytes."""
+"""Fetch the model artifacts used in the experiment and check their bytes."""
 import hashlib
 import urllib.request
 from relay import ROOT
@@ -11,14 +11,24 @@ FILES = {
 }
 
 
-def fetch():
+MINI = {
+    "tokenizer.json": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0",
+    "onnx/model_quantized.onnx": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1",
+}
+
+
+def fetch(mini=False):
     model = ROOT / "model"
-    model.mkdir(exist_ok=True)
-    for remote, expected in FILES.items():
+    base, files = BASE, FILES
+    if mini:
+        model = model / "mini"
+        base, files = BASE.replace("flan-t5-small", "all-MiniLM-L6-v2"), MINI
+    model.mkdir(exist_ok=True, parents=True)
+    for remote, expected in files.items():
         target = model / remote.split("/")[-1]
         if not target.exists():
             temp = target.with_suffix(".part")
-            urllib.request.urlretrieve(BASE + remote, temp)
+            urllib.request.urlretrieve(base + remote, temp)
             if hashlib.sha256(temp.read_bytes()).hexdigest() != expected:
                 raise ValueError(f"Unexpected download: {remote}")
             temp.replace(target)
@@ -28,5 +38,8 @@ def fetch():
 
 
 if __name__ == "__main__":
-    fetch()
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--mini", action="store_true")
+    fetch(parser.parse_args().mini)
 

@@ -39,12 +39,14 @@ def summary(rows):
             rate(known, "correct"), rate(unknown, "correct")]
 
 
-def main(neural=False):
+def main(neural=False, vectors=False):
     folder = ROOT / "results"
     folder.mkdir(exist_ok=True)
     with (ROOT / "questions.csv").open(encoding="utf8") as f:
         data = list(csv.DictReader(f))
-    modes = {"bm25": None, "boosted": None, "guarded": None}
+    modes = {"bm25": None, "boosted": None, "guarded": None, "identity": None}
+    if vectors:
+        modes.update(dense=None, hybrid=None, hybrid_raw=None)
     if neural:
         from functools import partial
         from neural import predict
@@ -59,11 +61,13 @@ def main(neural=False):
             table.append("| " + " | ".join([split, mode, *scores]) + " |")
     report = "\n".join(table) + "\n"
     print(report)
-    (folder / ("flan.md" if neural else "scores.md")).write_text(report, encoding="utf8")
+    (folder / ("flan.md" if neural else "comparison.md" if vectors else "scores.md")).write_text(report, encoding="utf8")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--flan", action="store_true")
-    main(parser.parse_args().flan)
-
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument("--vectors", action="store_true")
+    group.add_argument("--flan", action="store_true")
+    args = parser.parse_args()
+    main(args.flan, args.vectors)
