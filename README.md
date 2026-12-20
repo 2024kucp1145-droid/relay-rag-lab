@@ -1,5 +1,9 @@
 # Relay · RAG Answer Quality Lab
 
+**[Open live demo](https://2024kucp1145-droid.github.io/relay-rag-lab/)** · [Replay model outputs](https://2024kucp1145-droid.github.io/relay-rag-lab/#benchmark) · [Browse 24 runbooks](https://2024kucp1145-droid.github.io/relay-rag-lab/#sources)
+
+Try the Studio camera question first, then select *Paraphrase*. Four lexical modes run in your browser. The benchmark replays all nine recorded pipelines across 72 questions, including MiniLM and FLAN-T5. No account or API key required.
+
 **Can a correctly cited answer still mislead an operator?** Ask about the Studio camera's dimming delay. The original guarded system confidently cites the [light controller](corpus/R21.md). Its four-minute value is real within this fictional site, but the camera is absent. The new identity check refuses that question. [Six paired tests](results/pairs.md) show where it still fails.
 
 [Failure analysis](FAILURES.md) · [Question labels](questions.csv) · [Runbooks](corpus) · [All prediction traces](results)
@@ -91,3 +95,7 @@ Collect blind questions for unseen sites and longer, varied manuals. Freeze the 
 ## Contributions and AI use
 
 Piyush selected the RAG quality track and brought the review findings that motivated the identity and vector experiments. OpenAI Codex designed and coded the pipeline, explorer, tests and benchmarks, authored the synthetic data and documentation, and ran the experiments. FLAN-T5-small generated values in the neural runs. MiniLM embedded queries and documents. Labels have no independent human validation.
+
+## Maintain the demo
+
+After regenerating results, run `python build_demo.py` and `node check_demo.js`. The parity check compares answers, claims and ranked scores with all 288 recorded lexical predictions. Preview with `python -m http.server 8000 --directory docs --bind 127.0.0.1`. GitHub Pages serves the checked-in docs folder.

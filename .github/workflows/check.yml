@@ -13,4 +13,6 @@ jobs:
       - run: python -m unittest -v
       - run: python evaluate.py
       - run: python challenge.py
-      - run: git diff --exit-code -- results
+      - run: python build_demo.py
+      - run: node check_demo.js
+      - run: git diff --exit-code -- results docs
