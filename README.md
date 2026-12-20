@@ -2,7 +2,7 @@
 
 **[Open live demo](https://2024kucp1145-droid.github.io/relay-rag-lab/)** · [Replay model outputs](https://2024kucp1145-droid.github.io/relay-rag-lab/#benchmark) · [Browse 24 runbooks](https://2024kucp1145-droid.github.io/relay-rag-lab/#sources)
 
-Try the Studio camera question first, then select *Paraphrase*. Four lexical modes run in your browser. The benchmark replays all nine recorded pipelines across 72 questions, including MiniLM and FLAN-T5. No account or API key required.
+Start with *Studio lights*, then choose *Studio camera* and expand **Compare two search methods**. Four lexical modes run in your browser. The benchmark replays all nine recorded pipelines across 72 questions, including MiniLM and FLAN-T5. No account or API key required.
 
 **Can a correctly cited answer still mislead an operator?** Ask about the Studio camera's dimming delay. The original guarded system confidently cites the [light controller](corpus/R21.md). Its four-minute value is real within this fictional site, but the camera is absent. The new identity check refuses that question. [Six paired tests](results/pairs.md) show where it still fails.
 
